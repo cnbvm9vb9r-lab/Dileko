@@ -8,6 +8,8 @@ description: >-
   more of.
 ---
 
+> **Data folder:** `instagram/` in this skill means the `instagram/` folder at the root of this repository (not inside the skill folder). Create it if missing. Commit and push changes to it so they persist across sessions.
+
 # ig-audit
 
 The only honest source of what works for an account is that account. Every
@@ -24,7 +26,7 @@ Ask for whichever the user has:
   screenshot is worth more than the rest combined.
 - Or just the posts and their view counts, which is enough for a first pass.
 
-Also read `~/.claude/instagram/log.md` if it exists, since it records which
+Also read `instagram/log.md` if it exists, since it records which
 hook formula each post used.
 
 ## What to actually measure

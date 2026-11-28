@@ -7,6 +7,8 @@ description: >-
   say here", or wants a batch for their daily engagement round.
 ---
 
+> **Data folder:** `instagram/` in this skill means the `instagram/` folder at the root of this repository (not inside the skill folder). Create it if missing. Commit and push changes to it so they persist across sessions.
+
 # ig-comment
 
 Commenting is the highest-leverage twenty minutes on Instagram and the easiest
@@ -82,7 +84,7 @@ Post the first. It concedes something and it has a number in it.
 
 For an engagement round, ask for the 5 to 10 posts as pasted text in one
 message, return one comment each in a single block, and keep a running note in
-`~/.claude/instagram/log.md` of who has been commented on this week.
+`instagram/log.md` of who has been commented on this week.
 Commenting on the same three accounts every day is visible and it looks like
 exactly what it is.
 
