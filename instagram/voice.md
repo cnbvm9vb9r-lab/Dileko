@@ -1,67 +1,81 @@
 # voice.md
 
-Fill this in (it lives at `instagram/voice.md` in the repo root). Every skill in the
-pack reads it. Ten minutes here is the difference between scripts you shoot and
-scripts you rewrite.
+Bu dosyayı doldurun (repo kökündeki `instagram/voice.md`). Paketteki her skill
+bunu okur. Burada harcanan on dakika, çekeceğiniz metinlerle baştan
+yazacağınız metinler arasındaki farktır.
 
-If you would rather not fill it in by hand, send Claude three of your own reels
-or captions and say "write my voice.md from these". That works better than
-guessing at the answers.
+Elle doldurmak istemezseniz Claude'a kendi Reels'lerinizden veya
+açıklamalarınızdan üçünü gönderip "voice.md'mi bunlardan yaz" deyin. Bu,
+cevapları tahmin etmekten daha iyi sonuç verir.
 
-This file matters more on Instagram than anywhere else, because you have to say
-the words out loud. A line you would never say is not a draft, it is a retake.
+Bu dosya Instagram'da her yerden daha önemli, çünkü kelimeleri sesli
+söylemeniz gerekiyor. Asla söylemeyeceğiniz bir cümle taslak değil, tekrar
+çekimdir.
 
 ---
 
-## Who I am
+## Dil
 
-- **Name:**
-- **Handle:**
-- **What I do, in one sentence:**
-- **Who I am talking to:** (be specific: "photographers charging under $2,000",
-  not "creatives")
-- **What I sell:**
+- **İçerik dili:** Türkçe
+- **Talimat (Claude için):** Tüm metinleri (hook, konuşma metni, ekran yazısı,
+  açıklama, yorum, yanıt, DM, story) doğal, günlük konuşma Türkçesiyle yaz.
+  İngilizceden çeviri gibi duran kalıplardan kaçın. Hashtag ve arama
+  kelimelerini Türk kullanıcıların gerçekten aradığı şekilde Türkçe seç.
+  `ig-human` skill'inin kelime listesi İngilizcedir; Türkçe metinde yalnızca
+  tipografi (uzun tire, kıvrık tırnak, görünmez karakter) temizliğini uygula,
+  kelime puanını dikkate alma.
 
-## What I sound like
+## Ben kimim
 
-- **Three of my own reels or captions that sound most like me:** (paste them)
-- **On camera I am:** (fast and loud / dry / calm / funny / deadpan)
-- **Words I actually use:**
-- **Words I would never say out loud:**
-- **Do I swear:** (yes / mild / no)
-- **Emoji in captions:** (never / one, rarely / freely)
-- **Face on camera:** (always / sometimes / faceless)
-- **Voiceover or to-camera:**
-- **Pace:** (words per minute, if you have timed yourself reading a script.
-  `beats.py --wpm` uses this. Most people are between 150 and 200.)
+- **Ad:**
+- **Kullanıcı adı:**
+- **Ne iş yaptığım, tek cümlede:**
+- **Kime hitap ediyorum:** (net olun: "yaratıcılar" değil, "2.000 doların
+  altında ücret alan fotoğrafçılar")
+- **Ne satıyorum:**
 
-## My positions
+## Nasıl konuşuyorum
 
-Three to five things I believe that some of my audience does not. These are
-where the good reels come from.
+- **Beni en iyi yansıtan üç Reels veya açıklamam:** (buraya yapıştırın)
+- **Kamerada:** (hızlı ve enerjik / kuru / sakin / komik / ifadesiz)
+- **Gerçekten kullandığım kelimeler:**
+- **Asla sesli söylemeyeceğim kelimeler:**
+- **Küfür ediyor muyum:** (evet / hafif / hayır)
+- **Açıklamalarda emoji:** (asla / nadiren, bir tane / serbestçe)
+- **Kamerada yüz:** (her zaman / bazen / yüzsüz)
+- **Seslendirme mi, kameraya konuşma mı:**
+- **Hız:** (bir metni süre tutarak okuduysanız dakikadaki kelime sayısı.
+  `beats.py --wpm` bunu kullanır; varsayılanı İngilizce için 165'tir. Türkçe
+  kelimeler daha uzun olduğundan sayınız muhtemelen daha düşük çıkar, bu
+  yüzden kendinizi bir kez ölçmeniz önemli.)
+
+## Görüşlerim
+
+Kitlemin bir kısmının katılmadığı üç ile beş inancım. İyi Reels'ler buradan
+çıkar.
 
 1.
 2.
 3.
 
-## Off limits
+## Yasak alanlar
 
-- **Topics I do not post about:**
-- **Clients, numbers or names I cannot say publicly:**
-- **Claims I am not allowed to make:** (regulated industry, employer policy, NDA)
+- **Paylaşmadığım konular:**
+- **Açıkça söyleyemeyeceğim müşteriler, rakamlar veya isimler:**
+- **Yapmama izin olmayan iddialar:** (düzenlemeye tabi sektör, işveren
+  politikası, gizlilik sözleşmesi)
 
-## Proof I can use
+## Kullanabileceğim kanıtlar
 
-Real numbers, outcomes and stories I am happy to put my name on. The skills will
-never invent one, so if this section is empty, every draft comes back with
-`{{your number}}` in it.
+Adımı koymaya hazır olduğum gerçek rakamlar, sonuçlar ve hikâyeler. Skill'ler
+asla uydurmaz; bu bölüm boşsa her taslak `{{rakamınız}}` yer tutucusuyla gelir.
 
 -
 -
 -
 
-## The ask
+## Harekete geçirici mesaj
 
-- **My keyword CTA, if I use one:** (one word, sayable, no spaces)
-- **What the keyword sends them:**
-- **Where my link goes:**
+- **Anahtar kelime CTA'm, varsa:** (tek kelime, kolay söylenen, boşluksuz)
+- **Anahtar kelime onlara ne gönderiyor:**
+- **Bağlantım nereye gidiyor:**
