@@ -34,7 +34,7 @@ söylemeniz gerekiyor. Asla söylemeyeceğiniz bir cümle taslak değil, tekrar
   değer vermeyi, başkalarına saygı duymayı ve hayatta güzel izler bırakmayı
   anlatıyorum.
 - **Kime hitap ediyorum:** Gençler (ortaokul ve lise çağı). Reels doğrudan onlara "sen" diye konuşur; nasihat değil, arkadaşça ve esprili.
-- **Ne satıyorum:**
+- **Ne satıyorum:** Henüz bir şey satmıyorum. *İyi İz Bırak* henüz satışta değil; şu anki hedef kitap çıkmadan önce takipçi toplamak. Çağrılar satış değil: takip, kaydet, yorum.
 
 ## Nasıl konuşuyorum
 

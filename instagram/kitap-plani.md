@@ -53,12 +53,15 @@ Her gün 1 Story: bir "Dilek'in Notu" cümlesi + anket veya soru çıkartması.
 - **Hassas bölümler (15, 17, sanal kumar):** Instagram madde, kumar ve
   benzeri kelimelerde erişimi kısıtlayabiliyor. Bu bölümleri planın ileri
   haftalarına bıraktım ve dikkatli bir dille yazacağım.
-- Her içeriğin sonunda tek bir çağrı olacak (kitabı nereden alacaklarını
-  "Sorular" bölümündeki cevaba göre yazacağım).
+- **Kitap henüz satışta değil.** Bu dönemin amacı kitap çıkmadan takipçi
+  toplamak. Her içeriğin sonunda tek çağrı var: yorum, kaydet veya takip.
+  Satış çağrısı yok; kitap çekimlerde görünür ama "satın al" denmez.
+- Çıkış tarihi belli olunca son 3–4 haftaya bir lansman serisi eklenecek
+  (geri sayım, kapak, kitaptan ilk sayfalar, yazım hikâyesi).
 
 ## Sorular (cevaplanınca güncellenecek)
 
-1. Instagram'da kime konuşuyoruz: gençlere mi, ebeveyn ve öğretmenlere mi?
+1. ~~Kime konuşuyoruz?~~ Gençlere.
 2. Kamerada siz mi olacaksınız, yoksa seslendirme + yazı + görsel mi?
-3. Kitap nereden satın alınıyor (bağlantı / mağaza)?
+3. ~~Kitap nereden satın alınıyor?~~ Henüz satışta değil. Çıkış tarihi belli mi?
 4. Kitabı yazarken yaşadığınız, paylaşabileceğiniz gerçek anlar var mı?
