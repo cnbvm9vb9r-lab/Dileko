@@ -33,8 +33,7 @@ söylemeniz gerekiyor. Asla söylemeyeceğiniz bir cümle taslak değil, tekrar
   İletişim ve Kişisel İmaj Rehberi* kitabının yazarıyım. Gençlere kendilerine
   değer vermeyi, başkalarına saygı duymayı ve hayatta güzel izler bırakmayı
   anlatıyorum.
-- **Kime hitap ediyorum:** (net olun: "yaratıcılar" değil, "2.000 doların
-  altında ücret alan fotoğrafçılar")
+- **Kime hitap ediyorum:** Gençler (ortaokul ve lise çağı). Reels doğrudan onlara "sen" diye konuşur; nasihat değil, arkadaşça ve esprili.
 - **Ne satıyorum:**
 
 ## Nasıl konuşuyorum
