@@ -6,7 +6,7 @@ Dilek Bağrı (18 bölüm, yaklaşık 20.000 kelime)
 BULUNANLAR: 18 Mert & Ece sahnesi (hikâye), 17 "Dilek'in Notu" (alıntılık
 cümle), 17 "Sıra Sende" soru listesi (mekanizma), çok sayıda tartışma açan
 iddia, 2 rakam (ilk izlenim 7–30 saniye; %55/%38/%7 kuralı — aşağıdaki nota
-bakın), kişisel hikâye: yalnızca ithaf (oğlunuz Barkın).
+bakın), kişisel hikâye: yalnızca ithaf (oğlunuza).
 
 Kitap içerik açısından çok zengin; tek kitaptan aylarca paylaşım çıkar.
 Eksik olan tek şey sizin kendi hikâyeleriniz (bkz. "Sorular").
