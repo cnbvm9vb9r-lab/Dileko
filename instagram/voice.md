@@ -27,9 +27,12 @@ söylemeniz gerekiyor. Asla söylemeyeceğiniz bir cümle taslak değil, tekrar
 
 ## Ben kimim
 
-- **Ad:**
+- **Ad:** Dilek Bağrı
 - **Kullanıcı adı:**
-- **Ne iş yaptığım, tek cümlede:**
+- **Ne iş yaptığım, tek cümlede:** *İyi İz Bırak — Gençler İçin Görgü,
+  İletişim ve Kişisel İmaj Rehberi* kitabının yazarıyım. Gençlere kendilerine
+  değer vermeyi, başkalarına saygı duymayı ve hayatta güzel izler bırakmayı
+  anlatıyorum.
 - **Kime hitap ediyorum:** (net olun: "yaratıcılar" değil, "2.000 doların
   altında ücret alan fotoğrafçılar")
 - **Ne satıyorum:**
@@ -48,6 +51,19 @@ söylemeniz gerekiyor. Asla söylemeyeceğiniz bir cümle taslak değil, tekrar
   `beats.py --wpm` bunu kullanır; varsayılanı İngilizce için 165'tir. Türkçe
   kelimeler daha uzun olduğundan sayınız muhtemelen daha düşük çıkar, bu
   yüzden kendinizi bir kez ölçmeniz önemli.)
+
+## Görsel kimlik
+
+Örnekler: `instagram/marka/tanitim-1.jpg`, `instagram/marka/tanitim-2.jpg`
+
+- **Zemin:** beyaz / çok açık krem
+- **Vurgu renkleri:** turuncu fırça darbeleri ve "ışık" çizgileri, pembe el izi
+  (kitabın simgesi), alıntılar için pembe fırça lekesi kutusu
+- **Yazı:** el yazısı tarzı, siyah; isim büyük, alıntı orta boy
+- **Fotoğraf:** Dilek solda, kameraya bakıyor, eli çenesinde, siyah üst;
+  sağ altta kitap
+- **Carousel ve kapaklar bu düzende olmalı.** Akış gönderileri için 1080x1350
+  (4:5) kullan; kare görseller profilde kenarlardan kırpılır.
 
 ## Görüşlerim
 
